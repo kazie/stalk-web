@@ -18,6 +18,13 @@ updates:
         update-types:
           - "minor"
           - "patch"
+      # Indirect (lockfile-only) updates, which fit neither group above
+      indirect-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
     # Keep major updates separate as they might contain breaking changes
     open-pull-requests-limit: 10
     ignore:
@@ -26,6 +33,10 @@ updates:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
     versioning-strategy: "auto"
+    # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
+    # stays current, security fixes included.
+    allow:
+      - dependency-type: "all"
     labels:
       - "dependencies"
       - "pnpm"
@@ -55,11 +66,22 @@ updates:
         update-types:
           - "minor"
           - "patch"
+      # Indirect (lockfile-only) updates, which fit neither group above
+      indirect-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
     open-pull-requests-limit: 10
     ignore:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
     versioning-strategy: "auto"
+    # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
+    # stays current, security fixes included.
+    allow:
+      - dependency-type: "all"
     labels:
       - "dependencies"
       - "pnpm"
