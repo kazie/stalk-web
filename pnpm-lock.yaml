@@ -653,8 +653,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@inquirer/ansi@2.0.8':
-    resolution: {integrity: sha512-WpQM+Ti6Z40EFwwt+uL2p4UabT+W179zHp6HhLVOzfbwnVn05IPO/eXIZXGNqcT1jbQ15SujNLzQ39k4QPPxBQ==}
+  '@inquirer/ansi@2.1.2':
+    resolution: {integrity: sha512-gs91nc/KlpNAEWKdSrxZ+Sqwv/IxWMXvGkORdr0gmAz1eDre1o9Y7RCusRMS78TvUyNGiy+nPjQpIsMk2FDZfg==}
     engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
 
   '@inquirer/confirm@6.3.2':
@@ -3845,7 +3845,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@inquirer/ansi@2.0.8': {}
+  '@inquirer/ansi@2.1.2': {}
 
   '@inquirer/confirm@6.3.2(@types/node@26.6.12)':
     dependencies:
@@ -3856,7 +3856,7 @@ snapshots:
 
   '@inquirer/core@12.0.3(@types/node@26.6.12)':
     dependencies:
-      '@inquirer/ansi': 2.0.8
+      '@inquirer/ansi': 2.1.2
       '@inquirer/figures': 2.1.1
       '@inquirer/type': 4.1.1(@types/node@26.6.12)
       cli-width: 4.1.0
