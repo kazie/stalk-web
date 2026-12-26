@@ -32,7 +32,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
@@ -42,9 +42,9 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "~6.0.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.2"
+    "vue-tsc": "^3.4.4"
   }
 }
